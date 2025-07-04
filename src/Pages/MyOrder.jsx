@@ -34,7 +34,7 @@ const MyOrder = () => {
       // Simulate auto status update
       const updatedOrders = userOrders.map((order) => {
         if (order.status === "Processing") {
-          return { ...order, status: "Shipped" }; // Simulate shipping after load
+          return { ...order, status: "Shipped" }; 
         }
         return order;
       });
