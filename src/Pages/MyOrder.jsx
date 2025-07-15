@@ -10,18 +10,6 @@ const statusIcon = {
 const MyOrder = () => {
   const [orders, setOrders] = useState([]);
 
-  // useEffect(() => {
-  //   const user = JSON.parse(localStorage.getItem("user"));
-  //   const allOrders = JSON.parse(localStorage.getItem("orders")) || [];
-
-  //   if (user) {
-  //     const userOrders = allOrders.filter(
-  //       (order) => order.userEmail === user.email
-  //     );
-  //     setOrders(userOrders);
-  //   }
-  // }, []);
-
   useEffect(() => {
     const user = JSON.parse(localStorage.getItem("user"));
     const allOrders = JSON.parse(localStorage.getItem("orders")) || [];

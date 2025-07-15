@@ -7,19 +7,19 @@ const userOrders = [
     orderId: "ORD1001",
     username: "Amit Sharma",
     status: "Pending",
-    products: [sampleData[0], sampleData[3], sampleData[6]], 
+    products: [sampleData[0], sampleData[1], sampleData[2]], 
   },
   {
     orderId: "ORD1002",
     username: "Priya Mehta",
     status: "Delivered",
-    products: [sampleData[2], sampleData[5]], 
+    products: [sampleData[2], sampleData[4]], 
   },
   {
     orderId: "ORD1003",
     username: "Rahul Verma",
     status: "Shipped",
-    products: [sampleData[18], sampleData[15], sampleData[19]], 
+    products: [sampleData[5], sampleData[6], sampleData[4]], 
   },
 ];
 

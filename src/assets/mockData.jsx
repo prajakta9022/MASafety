@@ -94,16 +94,16 @@ import v3 from './v3.jpeg'
 
 
 const sampleData = [
-  {
-    product_id: 1,
-    product_name: "Safety Helmet",
-    product_Description:
-      "Durable hard hat with shock absorption for construction sites.",
-    product_price: 1200,
-    product_star: 4.5,
-    delivery_time: "2-4 Days",
-    product_image: prod1,
-  },
+  // {
+  //   product_id: 1,
+  //   product_name: "Safety Helmet",
+  //   product_Description:
+  //     "Durable hard hat with shock absorption for construction sites.",
+  //   product_price: 1200,
+  //   product_star: 4.5,
+  //   delivery_time: "2-4 Days",
+  //   product_image: prod1,
+  // },
   {
     product_id: 2,
     product_name: "Safety Goggles",
@@ -182,7 +182,7 @@ const sampleData = [
   },
   {
     product_id: 10,
-    product_name: "Disposable Apron",
+    product_name: "Steel Toe Safety Boots",
     product_Description:
       "Lightweight, waterproof disposable apron ideal for hygiene and safety in medical and kitchen use.",
     product_price: 250,
