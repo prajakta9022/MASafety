@@ -19,18 +19,31 @@ import Inventory from "./Admin/Order/Inventory";
 const AdminRoutes = ({ role, setRole }) => {
   const currentRole = role || localStorage.getItem("userRole") || "accountAdmin";
 
+  // Define dashboard paths
+  const dashboardPaths = ["/admin/account", "/admin/order"];
+
+  // Check if the current path is a dashboard path
+  const isDashboard = dashboardPaths.includes(location.pathname);
+
+
   return (
     <div className="flex">
       <AdminSidebar role={role} />
       <div className="flex-1">
-        <AdminHeader
+
+        {/* Conditionally render the header */}
+        {!isDashboard && (
+          <AdminHeader role={role} />
+        )}
+
+        {/* <AdminHeader
           role={role}
-          user={{ name: "John Doe", image: "/default-avatar.png" }}
-          onLogout={() => {
-            localStorage.removeItem("userRole");
-            window.location.href = "/";
-          }}
-        />
+          // user={{ name: "John Doe", image: "/default-avatar.png" }}
+          // onLogout={() => {
+          //   localStorage.removeItem("userRole");
+          //   window.location.href = "/";
+          // }}
+        /> */}
 
         <Routes>
           {currentRole === "accountAdmin" ? (
